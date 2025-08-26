@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chatbot - 3D Interface</title>
+  <link rel="stylesheet" href="/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<div class="chat-container">
+  <div class="particles-bg">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <div class="chat-header">
+    <div class="bot-avatar">
+      <div class="avatar-ring"></div>
+      <i class="fas fa-robot"></i>
+    </div>
+    <div class="bot-info">
+      <h2>AI Assistant</h2>
+      <span class="status">Online</span>
+    </div>
+    <div class="header-actions">
+      <button class="action-btn" title="Settings">
+        <i class="fas fa-cog"></i>
+      </button>
+      <button class="action-btn minimize-btn" title="Minimize">
+        <i class="fas fa-minus"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="chat-messages" id="chatMessages">
+    <div class="welcome-message">
+      <div class="bot-message-container">
+        <div class="message bot-message">
+          <div class="message-content">
+            <p>Hello! I'm your AI assistant. How can I help you today?</p>
+          </div>
+          <div class="message-time">Just now</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="typing-indicator" id="typingIndicator">
+    <div class="bot-message-container">
+      <div class="message bot-message typing">
+        <div class="typing-dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chat-input-container">
+    <div class="input-wrapper">
+      <input type="text" id="messageInput" placeholder="Type your message..." autocomplete="off">
+      <button id="sendButton" class="send-btn" title="Send message">
+        <div class="btn-content">
+          <i class="fas fa-paper-plane"></i>
+          <span class="btn-ripple"></span>
+        </div>
+      </button>
+    </div>
+    <div class="quick-actions">
+      <button class="quick-btn" data-message="Hello">
+        <i class="fas fa-hand-wave"></i>
+        <span>Hello</span>
+      </button>
+      <button class="quick-btn" data-message="What can you do?">
+        <i class="fas fa-question-circle"></i>
+        <span>Features</span>
+      </button>
+      <button class="quick-btn" data-message="Help me">
+        <i class="fas fa-life-ring"></i>
+        <span>Help</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
